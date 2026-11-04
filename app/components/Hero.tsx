@@ -1,5 +1,6 @@
 import BlueprintScene from "./BlueprintScene";
 import Reveal from "./Reveal";
+import TypingTitle from "./TypingTitle";
 import { RESUME_URL } from "./config";
 
 export default function Hero() {
@@ -11,25 +12,24 @@ export default function Hero() {
           <div>
             <Reveal>
               <p className="mb-6 inline-flex items-center gap-2 rounded-sm border border-blueprint-light/40 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-blueprint-light">
-                <span className="h-1.5 w-1.5 rounded-full bg-brass" />
-                Full-stack web · Web apps · AI automation
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brass" />
+                Full-stack development · AI · CRM
               </p>
             </Reveal>
 
             <Reveal delay={0.05}>
               <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-paper md:text-6xl">
-                I build full-stack websites
-                <br />
-                &amp; web apps that convert.
+                Full-Stack Developer
+                <TypingTitle />
               </h1>
             </Reveal>
 
             <Reveal delay={0.1}>
               <p className="mt-6 max-w-lg text-base leading-relaxed text-paper/70 md:text-lg">
-                Business sites, online stores, booking platforms, CRMs,
-                dashboards, and AI automation — designed, built, and shipped
-                end to end. One developer, no account managers, no agency
-                layers, no handoffs.
+                I build web applications, connect your CRM, and automate
+                the work that slows your business down. From AI assistants
+                and lead follow-ups to SaaS platforms and customer portals,
+                I bring your tools together in one connected system.
               </p>
             </Reveal>
 
@@ -49,26 +49,26 @@ export default function Hero() {
                   Start a project
                 </a>
                 <a
-                  href="#work"
+                  href="#revacore"
                   className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
                 >
-                  See what I build
+                  Explore RevaCore
                 </a>
-                <a
+                {RESUME_URL && <a
                   href={RESUME_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
                 >
                   Resume
-                </a>
+                </a>}
               </div>
             </Reveal>
 
             <Reveal delay={0.2}>
               <dl className="mt-10 grid max-w-lg grid-cols-3 gap-6 border-t border-blueprint-light/20 pt-6 font-mono">
                 <div>
-                  <dt className="text-2xl font-semibold text-paper md:text-3xl">5+</dt>
+                  <dt className="text-2xl font-semibold text-paper md:text-3xl">5</dt>
                   <dd className="mt-1 text-[11px] uppercase tracking-widest text-paper/50">
                     Years shipping software &amp; AI
                   </dd>
@@ -108,7 +108,7 @@ export default function Hero() {
               </div>
               <div className="flex justify-between border-b border-blueprint-light/20 py-2">
                 <span>Discipline</span>
-                <span className="text-paper">Full-stack + AI</span>
+                <span className="text-paper">Full-stack / AI / CRM</span>
               </div>
               <div className="flex justify-between pt-2">
                 <span>Base</span>

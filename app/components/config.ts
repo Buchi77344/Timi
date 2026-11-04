@@ -10,10 +10,8 @@ export const WHATSAPP_DISPLAY = "+234 813 549 5049";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER.replace(/[^0-9]/g, "")}`;
 
 // TODO: set the real public resume URL (e.g. a hosted PDF or Google Drive link).
-export const RESUME_URL = "https://link-to-your-resume.pdf";
+export const RESUME_URL = "";
 
 // Selected work.
 export const REVACORE_LIVE_URL = "https://getrevacore.com/";
-// No public repo URL provided for RevaCore -> the "View code" button is omitted.
 export const NYREDEALS_URL = "https://nyredeals.com/";
-// WordPress client site -> no public repo, so no "View code" button.

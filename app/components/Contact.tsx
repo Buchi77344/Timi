@@ -24,16 +24,16 @@ export default function Contact() {
               want to build.
             </h2>
             <p className="mt-5 max-w-md text-paper/65">
-              Website, web app, online store, booking system, or AI
-              automation — or all of it wired together. Message me with what
-              you&apos;re trying to build and I&apos;ll tell you honestly
-              what it takes.
+              Need an AI assistant, a connected CRM, or a full-stack web
+              application? Tell me about your business, the tools you use,
+              and the workflow you want to improve. I&apos;ll help you scope
+              the next step.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
               <a
                 href={EMAIL_HREF}
-                className="rounded-sm bg-brass px-6 py-3 font-mono text-xs uppercase tracking-widest text-ink transition-transform hover:-translate-y-0.5"
+                className="max-w-full break-all rounded-sm bg-brass px-4 py-3 font-mono text-xs uppercase tracking-widest text-ink transition-transform hover:-translate-y-0.5"
               >
                 {EMAIL}
               </a>
@@ -41,7 +41,7 @@ export default function Contact() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
+                className="max-w-full rounded-sm border border-paper/30 px-4 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
               >
                 <WhatsAppIcon className="mr-1.5 h-3.5 w-3.5" />
                 WhatsApp {WHATSAPP_DISPLAY}
@@ -50,7 +50,7 @@ export default function Contact() {
                 href="https://www.fiverr.com/onyebuchifestus"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
+                className="max-w-full rounded-sm border border-paper/30 px-4 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
               >
                 View Fiverr profile
               </a>
@@ -96,7 +96,7 @@ export default function Contact() {
       <div className="border-t border-blueprint-light/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-6 font-mono text-[11px] uppercase tracking-widest text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <span>&copy; {new Date().getFullYear()} Timi Festus</span>
-          <span>Full-stack developer · Websites &amp; web apps · AI automation</span>
+          <span>Full-Stack Developer | AI Automation &amp; CRM Integration Specialist</span>
         </div>
       </div>
     </section>

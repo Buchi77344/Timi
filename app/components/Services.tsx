@@ -10,51 +10,39 @@ type Module = {
 
 const modules: Module[] = [
   {
-    tag: "Module — Web",
-    title: "Websites that convert",
+    tag: "01 — Automation",
+    title: "AI Automation",
     description:
-      "Business sites, landing pages, portfolios, church and non-profit sites, news and blog builds — any kind of website, designed to turn visitors into customers, not just look good.",
+      "Give your team more time for customers. I build AI assistants and workflows that handle repetitive tasks and keep conversations moving.",
     items: [
-      "Custom WordPress/PHP or React/Next.js builds",
-      "SEO structure & performance built in from day one",
-      "Lead capture forms & funnels",
-      "News, blog & article systems you can self-manage",
+      "AI assistants for customer questions & lead qualification",
+      "Automated email replies with AI-assisted responses",
+      "Lead follow-ups & appointment workflows",
+      "Business workflows powered by n8n & AI APIs",
     ],
   },
   {
-    tag: "Module — Apps",
-    title: "Web apps & platforms",
+    tag: "02 — CRM",
+    title: "CRM Development & Integration",
     description:
-      "E-commerce stores, booking systems, marketplaces, school portals, and CRMs — the systems behind the website, keeping products, bookings, and clients in one place instead of five disconnected tools.",
+      "Keep your leads, conversations, and business tools connected with a CRM built around the way your team works.",
     items: [
-      "E-commerce stores with payments & order admin",
-      "Booking & scheduling systems",
-      "CRMs, dashboards & client portals",
-      "Multi-tenant, role-based platforms",
+      "Custom CRM systems & customer dashboards",
+      "GoHighLevel setup, integrations & workflows",
+      "API integrations across your existing tools",
+      "Lead capture, pipeline management & follow-ups",
     ],
   },
   {
-    tag: "Module — Data",
-    title: "Calculators & data tools",
+    tag: "03 — Development",
+    title: "Full-Stack Web Development",
     description:
-      "Quoting engines, scoring models, and dashboards where the math has to be right, not just the interface — built on an Industrial Mathematics background.",
+      "Turn your idea into a complete web product, with a clear interface, a reliable backend, and the integrations your business needs.",
     items: [
-      "Cost, ROI & savings calculators",
-      "Scoring & ranking engines",
-      "Dashboards & reporting",
-      "Data pipelines aggregating dozens of external APIs",
-    ],
-  },
-  {
-    tag: "Module — AI",
-    title: "AI automation",
-    description:
-      "So leads get a response in minutes, not hours — automation that keeps working even if one AI provider goes down or gets rate-limited.",
-    items: [
-      "AI lead scoring across multiple LLM providers for reliability",
-      "AI-drafted replies across WhatsApp, email & web chat",
-      "n8n workflows connecting CRM, calendar & the tools you already use",
-      "Chatbots for site Q&A, lead qualification & appointment booking",
+      "Business websites with React, Next.js or WordPress",
+      "SaaS applications built from idea to launch",
+      "Dashboards & customer portals",
+      "Python / Django backends & REST APIs",
     ],
   },
 ];
@@ -68,19 +56,19 @@ export default function Services() {
             What I build
           </p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            Four modules, one build
+            Web apps. Connected CRMs. Smarter workflows.
           </h2>
           <p className="mt-4 text-ink/70">
-            Everything below is something I&apos;ve shipped for clients and
-            own products — and can build for you, standalone or wired
-            together into one system.
+            Three ways I help businesses capture leads, serve customers,
+            and reduce manual work — built individually or connected
+            into one system.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 md:grid-cols-2">
+        <div className="mt-14 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 lg:grid-cols-3">
           {modules.map((mod, i) => (
             <Reveal key={mod.title} delay={i * 0.08}>
-              <TiltCard className="h-full bg-paper p-8 md:p-10">
+              <TiltCard className="h-full bg-paper p-6 sm:p-8">
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-[11px] uppercase tracking-widest text-patina">
                     {mod.tag}

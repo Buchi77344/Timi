@@ -1,19 +1,11 @@
 import Reveal from "./Reveal";
 
 const schedule: { label: string; value: string }[] = [
-  {
-    label: "Frontend",
-    value: "React, Next.js, Astro, TypeScript, WordPress / PHP",
-  },
-  {
-    label: "Backend",
-    value: "Node.js, FastAPI, Django, Supabase — Postgres, Edge Functions, RLS",
-  },
-  { label: "AI / LLM", value: "OpenAI, Claude (Anthropic), Gemini, Groq, OpenRouter" },
-  { label: "Automation", value: "n8n, custom API integrations" },
-  { label: "Communications", value: "Twilio (WhatsApp), Resend / SendGrid (email)" },
-  { label: "Payments", value: "Paddle, Stripe" },
-  { label: "Deployment", value: "Vercel" },
+  { label: "Frontend", value: "React, Next.js, Tailwind CSS" },
+  { label: "Backend", value: "Python, Django, REST APIs" },
+  { label: "Database", value: "PostgreSQL, Supabase" },
+  { label: "Automation", value: "n8n, GoHighLevel, AI APIs" },
+  { label: "Additional", value: "WordPress" },
 ];
 
 export default function TechStack() {
@@ -30,8 +22,8 @@ export default function TechStack() {
             </h2>
           </div>
           <p className="max-w-sm text-sm text-paper/60">
-            The same stack across every project — chosen because it holds up
-            in production, not because it&apos;s trendy.
+            My core toolkit for building web products, connecting customer
+            data, and automating business workflows.
           </p>
         </Reveal>
 

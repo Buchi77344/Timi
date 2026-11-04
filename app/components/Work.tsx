@@ -1,3 +1,5 @@
+import Image from "next/image";
+import revacorePreview from "../../public/projects/revacore.png";
 import Reveal from "./Reveal";
 import TiltCard from "./TiltCard";
 import { NYREDEALS_URL, REVACORE_LIVE_URL } from "./config";
@@ -15,13 +17,14 @@ type Project = {
   codeUrl?: string;
   /** Optional preview screenshot shown at the top of the card. */
   image?: string;
+  imageKind?: "concept";
 };
 
 // Entries where `liveUrl` or `codeUrl` is omitted simply won't render that
 // button — add the link here once it's ready to share.
 const projects: Project[] = [
   {
-    tag: "Project — SaaS",
+    tag: "Flagship project — AI-powered CRM",
     title: "RevaCore",
     stack: [
       "React",
@@ -33,7 +36,7 @@ const projects: Project[] = [
       "Groq/Gemini/OpenRouter",
     ],
     description:
-      "AI-powered real estate CRM, built solo from architecture to production.",
+      "An AI-powered real estate CRM that brings full-stack development, AI integration, and CRM automation together in one product. Built solo from architecture to production.",
     highlights: [
       "Synced 4,300+ live Dubai property listings into a public marketplace via the Bayut API",
       "Built a multi-provider AI lead-scoring cascade (Groq → Gemini → OpenRouter fallback) so scoring keeps working if one provider goes down",
@@ -41,7 +44,7 @@ const projects: Project[] = [
     ],
     liveUrl: REVACORE_LIVE_URL,
     codeUrl: `${GH}/GetRevacore`,
-    image: "/projects/revacore.png",
+    image: revacorePreview.src,
   },
   {
     tag: "Project — Client",
@@ -69,7 +72,8 @@ const projects: Project[] = [
       "Built a predictive propensity model to flag likely sellers for proactive agent outreach",
       "Grounded scoring in UK Land Registry data for national coverage and accuracy",
     ],
-    image: "/projects/landwiz.jpg",
+    image: "/projects/previews/landwiz.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — Client",
@@ -86,7 +90,8 @@ const projects: Project[] = [
       // whatever this build actually shipped.
     ],
     // liveUrl: "", // add once you can share it (check client permission first)
-    image: "/projects/ukrental.jpg",
+    image: "/projects/previews/ukrental.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — SaaS",
@@ -99,7 +104,8 @@ const projects: Project[] = [
       "Designed the core navigation and UI architecture from scratch",
       "Deployed and configured for production on Render",
     ],
-    image: "/projects/socollab.jpg",
+    image: "/projects/previews/socollab.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — Web App",
@@ -113,7 +119,8 @@ const projects: Project[] = [
       "Auth + newsletter subscription with duplicate-email handling",
     ],
     codeUrl: `${GH}/Feed`,
-    image: "/projects/fundraising-theme.jpg",
+    image: "/projects/previews/fundraising-theme.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — Web App",
@@ -127,7 +134,8 @@ const projects: Project[] = [
       "Admin tooling for experiences, vendors, and orders",
     ],
     codeUrl: `${GH}/booking`,
-    image: "/projects/booking.jpg",
+    image: "/projects/previews/booking.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — EdTech",
@@ -141,7 +149,8 @@ const projects: Project[] = [
       "Role-based dashboards for admins, staff, and students",
     ],
     codeUrl: `${GH}/edusmart`,
-    image: "/projects/edusmart.jpg",
+    image: "/projects/previews/edusmart.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — EdTech",
@@ -155,7 +164,8 @@ const projects: Project[] = [
       "Automatic scoring with instant results and review",
     ],
     codeUrl: `${GH}/cbt`,
-    image: "/projects/cbt-exam.jpg",
+    image: "/projects/previews/cbt-exam.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — E-commerce",
@@ -169,7 +179,8 @@ const projects: Project[] = [
       "Admin panel for products, orders, and customers",
     ],
     codeUrl: `${GH}/ecommerce`,
-    image: "/projects/ecommerce.jpg",
+    image: "/projects/previews/ecommerce.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — Client",
@@ -183,7 +194,8 @@ const projects: Project[] = [
       "Fast, low-maintenance hosting setup",
     ],
     codeUrl: `${GH}/churchweb`,
-    image: "/projects/churchweb.jpg",
+    image: "/projects/previews/churchweb.png",
+    imageKind: "concept",
   },
   {
     tag: "Project — Portfolio",
@@ -202,6 +214,14 @@ const projects: Project[] = [
   },
 ];
 
+const [flagship, ...otherProjects] = projects;
+
+const flagshipCapabilities = [
+  { title: "Full-stack development", detail: "A real estate SaaS platform with a public property marketplace, a Supabase backend, and subscription payments." },
+  { title: "AI integration", detail: "Multi-provider AI lead scoring with fallback support, plus AI-drafted replies for customer conversations." },
+  { title: "CRM automation", detail: "A connected WhatsApp and email inbox, lead management, and market-specific follow-up sequences." },
+];
+
 export default function Work() {
   return (
     <section
@@ -214,28 +234,88 @@ export default function Work() {
             Selected work
           </p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            From first commit to production
+            The work behind the services
           </h2>
           <p className="mt-4 text-ink/70">
-            12+ shipped builds — SaaS products, web apps, online stores,
-            client sites, and AI automation — taken from architecture
-            decisions to live, working software.
+            RevaCore brings my three core services together. Explore the
+            flagship product, then browse more of my web development and
+            automation work.
           </p>
         </Reveal>
 
-        <div className="mt-14 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 md:grid-cols-2">
-          {projects.map((p, i) => (
+        <article id="revacore" aria-labelledby="revacore-title" className="mt-12 overflow-hidden rounded-sm border border-blueprint-light/30 bg-ink text-paper">
+          <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-2 lg:items-center lg:p-10">
+            <div className="min-w-0">
+              <p className="font-mono text-[11px] uppercase tracking-widest text-blueprint-light">{flagship.tag}</p>
+              <h3 id="revacore-title" className="mt-4 font-display text-4xl font-semibold tracking-tight sm:text-5xl">{flagship.title}</h3>
+              <p className="mt-4 leading-relaxed text-paper/70">{flagship.description}</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {flagship.stack.map((item) => <span key={item} className="rounded-sm border border-paper/20 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-paper/70">{item}</span>)}
+              </div>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <a href={flagship.liveUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-sm bg-brass px-5 py-3 font-mono text-xs uppercase tracking-widest text-ink transition-colors hover:bg-paper">Explore RevaCore</a>
+                <a href={flagship.codeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-sm border border-paper/30 px-5 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper">View code</a>
+              </div>
+            </div>
+            {flagship.image && <div className="relative aspect-[3/2] overflow-hidden rounded-sm border border-blueprint-light/30 bg-paper/5">
+              <Image src={revacorePreview} alt="RevaCore real estate CRM website preview" fill sizes="(min-width: 1024px) 500px, (min-width: 640px) 85vw, 90vw" className="object-contain" />
+            </div>}
+          </div>
+          <figure className="border-t border-blueprint-light/20 p-6 sm:p-8 lg:p-10">
+            <figcaption className="mb-5 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h4 className="font-display text-xl font-semibold">See RevaCore in action</h4>
+                <p className="mt-1 text-sm text-paper/60">A quick walkthrough of the live website.</p>
+              </div>
+              <span className="font-mono text-[11px] uppercase tracking-widest text-blueprint-light">28-second walkthrough</span>
+            </figcaption>
+            <video
+              autoPlay
+              muted
+              loop
+              controls
+              playsInline
+              preload="metadata"
+              poster={revacorePreview.src}
+              aria-label="RevaCore website walkthrough"
+              className="aspect-[1439/857] w-full rounded-sm border border-blueprint-light/30 bg-black"
+              width={1208}
+              height={720}
+            >
+              <source src="/projects/revacore-demo.mp4" type="video/mp4" />
+              Your browser does not support embedded video. <a href="/projects/revacore-demo.mp4">Watch the RevaCore walkthrough</a>.
+            </video>
+            <a href="/projects/revacore-demo.mp4" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm text-blueprint-light underline underline-offset-4 hover:text-paper">Open video in a new tab</a>
+          </figure>
+          <div className="grid border-t border-blueprint-light/20 md:grid-cols-3">
+            {flagshipCapabilities.map((capability, i) => (
+              <div key={capability.title} className="border-b border-blueprint-light/20 p-6 last:border-b-0 md:border-r md:border-b-0 md:last:border-r-0 sm:p-8">
+                <p className="font-mono text-[11px] uppercase tracking-widest text-brass">0{i + 1} — {capability.title}</p>
+                <p className="mt-3 text-sm leading-relaxed text-paper/70">{capability.detail}</p>
+              </div>
+            ))}
+          </div>
+        </article>
+
+        <h3 className="mt-14 font-display text-2xl font-semibold tracking-tight text-ink">More selected work</h3>
+        <div className="mt-6 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 md:grid-cols-2">
+          {otherProjects.map((p, i) => (
             <Reveal key={p.title} delay={Math.min(i, 6) * 0.06}>
               <TiltCard className="h-full bg-paper p-8 md:p-10">
                 {p.image && (
-                  <div className="mb-6 aspect-video w-full overflow-hidden rounded-sm border border-ink/10 bg-ink/5">
-                    <img
+                  <figure className="mb-6">
+                  <div className="relative aspect-[8/5] w-full overflow-hidden rounded-sm border border-ink/10 bg-ink/5">
+                    <Image
                       src={p.image}
-                      alt={`Screenshot of ${p.title}`}
+                      alt={`${p.imageKind === "concept" ? "Interface concept for" : "Screenshot of"} ${p.title}`}
                       loading="lazy"
-                      className="h-full w-full object-cover object-top grayscale-[20%] transition-all duration-500 hover:grayscale-0"
+                      fill
+                      sizes="(min-width: 1152px) 472px, (min-width: 768px) 45vw, 90vw"
+                      className="object-contain"
                     />
                   </div>
+                  {p.imageKind === "concept" && <figcaption className="mt-2 font-mono text-[10px] uppercase tracking-widest text-ink/55">Interface concept · illustrative preview</figcaption>}
+                  </figure>
                 )}
 
                 <div className="flex items-center justify-between">
