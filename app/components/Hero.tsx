@@ -19,7 +19,7 @@ export default function Hero() {
 
             <Reveal delay={0.05}>
               <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-paper md:text-6xl">
-                Hi, I&apos;m Timi Festus.
+                Hi, I&apos;m Onyebuchi Festus (Timi).
                 <TypingTitle />
               </h1>
             </Reveal>
@@ -104,7 +104,7 @@ export default function Hero() {
             <div className="pointer-events-none absolute bottom-0 right-0 w-[78%] border border-blueprint-light/40 bg-ink/80 p-4 font-mono text-[10px] uppercase tracking-widest text-paper/70 backdrop-blur-sm">
               <div className="flex justify-between border-b border-blueprint-light/20 pb-2">
                 <span>Drawn by</span>
-                <span className="text-paper">Timi Festus</span>
+                <span className="text-paper">Onyebuchi Festus (Timi)</span>
               </div>
               <div className="flex justify-between border-b border-blueprint-light/20 py-2">
                 <span>Discipline</span>

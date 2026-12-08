@@ -63,7 +63,7 @@ export default function Nav() {
             <path d="M11 0v22M0 11h22" stroke="#6fa3cf" />
             <circle cx="11" cy="11" r="2.5" fill="#b9812f" />
           </svg>
-          <span className="font-display text-[15px] font-semibold tracking-tight">Timi Festus</span>
+          <span className="font-display text-[15px] font-semibold tracking-tight">Timi</span>
         </a>
 
         <nav aria-label="Main navigation" className="hidden items-center gap-5 font-mono text-xs uppercase tracking-widest text-paper/70 xl:flex">

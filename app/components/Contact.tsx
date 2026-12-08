@@ -93,7 +93,7 @@ export default function Contact() {
 
       <div className="border-t border-blueprint-light/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-6 font-mono text-[11px] uppercase tracking-widest text-paper/40 sm:flex-row sm:items-center sm:justify-between">
-          <span>&copy; {new Date().getFullYear()} Timi Festus</span>
+          <span>&copy; {new Date().getFullYear()} Onyebuchi Festus (Timi)</span>
           <span>White-Label Development Partner for Agencies</span>
         </div>
       </div>

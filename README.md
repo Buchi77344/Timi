@@ -1,4 +1,4 @@
-# Timi Festus — Portfolio
+# Onyebuchi Festus (Timi) — Portfolio
 
 Next.js (App Router) + TypeScript + Tailwind v4 portfolio site for a full-stack developer — any kind of website or web app, plus AI automation.
 

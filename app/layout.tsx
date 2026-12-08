@@ -32,9 +32,9 @@ const plexMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Timi Festus — White-Label Development Partner for Agencies",
+  title: "Onyebuchi Festus (Timi) — White-Label Development Partner for Agencies",
   description:
-    "White-label web development for agencies by Timi Festus. Outsource web apps, CRM integrations, and AI automation without hiring a full-time developer. See RevaCore, NYRE Deals, and So Collab-able.",
+    "White-label web development for agencies by Onyebuchi Festus (Timi). Outsource web apps, CRM integrations, and AI automation without hiring a full-time developer. See RevaCore, NYRE Deals, and So Collab-able.",
 };
 
 export default function RootLayout({
