@@ -16,18 +16,16 @@ export default function Contact() {
         <div className="grid gap-12 md:grid-cols-[1.2fr_0.8fr] md:items-end">
           <Reveal>
             <p className="font-mono text-xs uppercase tracking-widest text-blueprint-light">
-              Start a project
+              Agency partnerships
             </p>
             <h2 className="mt-4 font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-              Tell me what you
-              <br />
-              want to build.
+              Need extra development capacity?
             </h2>
             <p className="mt-5 max-w-md text-paper/65">
-              Need an AI assistant, a connected CRM, or a full-stack web
-              application? Tell me about your business, the tools you use,
-              and the workflow you want to improve. I&apos;ll help you scope
-              the next step.
+              Agencies can outsource web development, CRM integrations, and
+              automation projects to me without adding a full-time developer.
+              I can work white-label behind your team or take ownership of a
+              defined project from scope through delivery.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -96,7 +94,7 @@ export default function Contact() {
       <div className="border-t border-blueprint-light/10">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-6 font-mono text-[11px] uppercase tracking-widest text-paper/40 sm:flex-row sm:items-center sm:justify-between">
           <span>&copy; {new Date().getFullYear()} Timi Festus</span>
-          <span>Full-Stack Developer | AI Automation &amp; CRM Integration Specialist</span>
+          <span>White-Label Development Partner for Agencies</span>
         </div>
       </div>
     </section>

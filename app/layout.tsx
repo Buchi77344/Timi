@@ -32,9 +32,9 @@ const plexMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Timi Festus — Full-Stack Developer | AI Automation & CRM Integration Specialist",
+  title: "Timi Festus — White-Label Development Partner for Agencies",
   description:
-    "Full-stack development, AI automation, and CRM integrations by Timi Festus. Custom CRMs, GoHighLevel, n8n workflows, SaaS applications, and customer portals. Explore RevaCore, my flagship AI-powered CRM.",
+    "White-label web development for agencies by Timi Festus. Outsource web apps, CRM integrations, and AI automation without hiring a full-time developer. See RevaCore, NYRE Deals, and So Collab-able.",
 };
 
 export default function RootLayout({

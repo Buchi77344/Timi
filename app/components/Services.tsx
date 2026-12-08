@@ -53,15 +53,15 @@ export default function Services() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-xl">
           <p className="font-mono text-xs uppercase tracking-widest text-patina">
-            What I build
+            White-label development support
           </p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            Web apps. Connected CRMs. Smarter workflows.
+            Extra development capacity, when your agency needs it.
           </h2>
           <p className="mt-4 text-ink/70">
-            Three ways I help businesses capture leads, serve customers,
-            and reduce manual work — built individually or connected
-            into one system.
+            Outsource a project or bring me in for a specific delivery sprint.
+            I work behind the scenes under your agency brand, so you can take
+            on more client work without hiring a full-time developer.
           </p>
         </Reveal>
 

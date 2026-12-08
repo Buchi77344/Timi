@@ -7,8 +7,8 @@ export default function Process() {
             How I work
           </p>
           <p className="mt-5 font-display text-2xl font-semibold leading-snug tracking-tight text-ink md:text-3xl">
-            No account managers. No agency layers. No juniors touching your
-            code — you talk directly to the person building your project.
+            An experienced developer working as an extension of your agency,
+            behind your brand and alongside your team.
           </p>
         </div>
 
@@ -16,26 +16,25 @@ export default function Process() {
           <div className="flex gap-4">
             <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-brass" />
             <p className="text-ink/70">
-              A B.Sc. in Industrial Mathematics shows up in how the logic
-              gets built — scoring models, calculators, and data pipelines
-              are checked for correctness, not just wired up to look
-              finished.
+              Bring me in for agency overflow, a defined project, or a delivery
+              sprint. You can take on more client work without committing to a
+              full-time hire.
             </p>
           </div>
           <div className="flex gap-4">
             <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-brass" />
             <p className="text-ink/70">
-              Every project is scoped, built, and shipped by one developer —
-              which means fewer handoffs, faster iteration, and someone who
-              actually understands your system end to end.
+              I work white-label when needed, with direct communication and
+              clear handoffs so your client gets a consistent experience
+              through your agency.
             </p>
           </div>
           <div className="flex gap-4">
             <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-brass" />
             <p className="text-ink/70">
-              Comfortable working across the full pipeline — website, CRM,
-              and automation — as one connected system rather than three
-              separate vendors that don&apos;t talk to each other.
+              From web apps and client portals to CRM integrations and
+              automation, I can own the development work your team needs to
+              ship.
             </p>
           </div>
         </div>

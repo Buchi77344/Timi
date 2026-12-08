@@ -8,6 +8,8 @@ import { NYREDEALS_URL, REVACORE_LIVE_URL } from "./config";
 const GH = "https://github.com/Buchi77344";
 
 type Project = {
+  attribution: "Client delivery" | "Personal concept" | "Personal project";
+  anchorId?: string;
   tag: string;
   title: string;
   stack: string[];
@@ -24,7 +26,8 @@ type Project = {
 // button — add the link here once it's ready to share.
 const projects: Project[] = [
   {
-    tag: "Flagship project — AI-powered CRM",
+    attribution: "Personal project",
+    tag: "Flagship · AI-powered CRM",
     title: "RevaCore",
     stack: [
       "React",
@@ -47,8 +50,10 @@ const projects: Project[] = [
     image: revacorePreview.src,
   },
   {
-    tag: "Project — Client",
-    title: "nyredeals.com",
+    attribution: "Client delivery",
+    anchorId: "nyre-deals",
+    tag: "Real estate investment platform",
+    title: "NYRE Deals",
     stack: ["WordPress", "PHP", "Custom Theme"],
     description:
       "Off-market property investment platform connecting serious buyers to income-producing NYC deals.",
@@ -62,7 +67,25 @@ const projects: Project[] = [
     image: "/projects/nyredeals.png",
   },
   {
-    tag: "Project — AI Automation",
+    attribution: "Client delivery",
+    anchorId: "so-collab-able",
+    tag: "Creator-brand collaboration platform",
+    title: "So Collab-able",
+    stack: ["Django", "Python", "JavaScript", "Render"],
+    description:
+      "Creator-brand collaboration marketplace for campaign management, creator discovery, and brand partnerships.",
+    highlights: [
+      "Built the full frontend: dashboard, messaging system, multi-step campaign wizard, and profile pages",
+      "Designed the core navigation and UI architecture from scratch",
+      "Deployed and configured for production on Render",
+    ],
+    liveUrl: "https://socollabable.com/",
+    image: "/projects/previews/socollab.png",
+    imageKind: "concept",
+  },
+  {
+    attribution: "Personal concept",
+    tag: "AI automation",
     title: "Landwiz",
     stack: ["n8n", "REST APIs", "UK Land Registry", "Automation"],
     description:
@@ -76,7 +99,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — Client",
+    attribution: "Client delivery",
+    tag: "Rental platform",
     title: "UK Rental Platform",
     // TODO: fill in the real stack — left empty rather than guessed so
     // you don't ship an inaccurate stack list to a client.
@@ -94,21 +118,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — SaaS",
-    title: "So Collab-able",
-    stack: ["Django", "Python", "JavaScript", "Render"],
-    description:
-      "TikTok Shop influencer–brand collaboration platform, from dashboard to campaign management.",
-    highlights: [
-      "Built the full frontend: dashboard, messaging system, multi-step campaign wizard, and profile pages",
-      "Designed the core navigation and UI architecture from scratch",
-      "Deployed and configured for production on Render",
-    ],
-    image: "/projects/previews/socollab.png",
-    imageKind: "concept",
-  },
-  {
-    tag: "Project — Web App",
+    attribution: "Personal concept",
+    tag: "Web app",
     title: "Fundraising Platform",
     stack: ["Django", "Python", "JavaScript", "HTML/CSS"],
     description:
@@ -123,7 +134,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — Web App",
+    attribution: "Personal concept",
+    tag: "Web app",
     title: "Experiences Booking Platform",
     stack: ["Django", "Python", "Payments", "SQLite"],
     description:
@@ -138,7 +150,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — EdTech",
+    attribution: "Personal concept",
+    tag: "EdTech",
     title: "Edusmart",
     stack: ["Django", "Python", "HTML/CSS"],
     description:
@@ -153,7 +166,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — EdTech",
+    attribution: "Personal concept",
+    tag: "EdTech",
     title: "CBT Exam Platform",
     stack: ["Django", "Python", "CSV Import"],
     description:
@@ -168,7 +182,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — E-commerce",
+    attribution: "Personal concept",
+    tag: "E-commerce",
     title: "E-commerce Store",
     stack: ["Django", "Python", "JavaScript", "Payments"],
     description:
@@ -183,7 +198,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — Client",
+    attribution: "Client delivery",
+    tag: "Church website",
     title: "Church Website",
     stack: ["Django", "Python", "HTML/CSS"],
     description:
@@ -198,7 +214,8 @@ const projects: Project[] = [
     imageKind: "concept",
   },
   {
-    tag: "Project — Portfolio",
+    attribution: "Personal concept",
+    tag: "Portfolio",
     title: "Festus — Developer Portfolio",
     stack: ["React", "TypeScript", "Vite"],
     description:
@@ -234,19 +251,34 @@ export default function Work() {
             Selected work
           </p>
           <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink md:text-4xl">
-            The work behind the services
+            Selected client work and product concepts
           </h2>
           <p className="mt-4 text-ink/70">
-            RevaCore brings my three core services together. Explore the
-            flagship product, then browse more of my web development and
-            automation work.
+            These projects show what I can deliver as an agency development
+            partner. Each is marked as client delivery, a personal project, or
+            a personal concept so the context is clear.
           </p>
         </Reveal>
+
+        <nav aria-label="Featured projects" className="mt-6 flex flex-wrap gap-3">
+          {[
+            ["#revacore", "01 · RevaCore"],
+            ["#nyre-deals", "02 · NYRE Deals"],
+            ["#so-collab-able", "03 · So Collab-able"],
+          ].map(([href, label]) => (
+            <a key={href} href={href} className="min-h-11 rounded-sm border border-ink/15 px-4 py-3 font-mono text-[11px] uppercase tracking-widest text-ink transition-colors hover:border-ink/50">
+              {label}
+            </a>
+          ))}
+        </nav>
 
         <article id="revacore" aria-labelledby="revacore-title" className="mt-12 overflow-hidden rounded-sm border border-blueprint-light/30 bg-ink text-paper">
           <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-2 lg:items-center lg:p-10">
             <div className="min-w-0">
-              <p className="font-mono text-[11px] uppercase tracking-widest text-blueprint-light">{flagship.tag}</p>
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="rounded-sm border border-brass/70 px-2 py-1 font-mono text-[10px] uppercase tracking-widest text-brass">{flagship.attribution}</span>
+                <span className="font-mono text-[11px] uppercase tracking-widest text-blueprint-light">{flagship.tag}</span>
+              </div>
               <h3 id="revacore-title" className="mt-4 font-display text-4xl font-semibold tracking-tight sm:text-5xl">{flagship.title}</h3>
               <p className="mt-4 leading-relaxed text-paper/70">{flagship.description}</p>
               <div className="mt-5 flex flex-wrap gap-2">
@@ -301,6 +333,7 @@ export default function Work() {
         <div className="mt-6 grid gap-px overflow-hidden rounded-sm border border-ink/10 bg-ink/10 md:grid-cols-2">
           {otherProjects.map((p, i) => (
             <Reveal key={p.title} delay={Math.min(i, 6) * 0.06}>
+              <article id={p.anchorId} className="h-full">
               <TiltCard className="h-full bg-paper p-8 md:p-10">
                 {p.image && (
                   <figure className="mb-6">
@@ -318,11 +351,13 @@ export default function Work() {
                   </figure>
                 )}
 
-                <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] uppercase tracking-widest text-patina">
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className={`rounded-sm border px-2 py-1 font-mono text-[10px] uppercase tracking-widest ${p.attribution === "Client delivery" ? "border-patina/40 text-patina" : "border-ink/20 text-ink/60"}`}>
+                    {p.attribution}
+                  </span>
+                  <span className="font-mono text-[11px] uppercase tracking-widest text-ink/60">
                     {p.tag}
                   </span>
-                  <span className="mx-4 h-px flex-1 bg-ink/10" />
                 </div>
 
                 <h3 className="mt-4 font-display text-xl font-semibold tracking-tight text-ink md:text-2xl">
@@ -380,6 +415,7 @@ export default function Work() {
                   )}
                 </div>
               </TiltCard>
+              </article>
             </Reveal>
           ))}
         </div>
