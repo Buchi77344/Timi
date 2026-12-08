@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const title = "for agencies";
+const title = "Full-Stack Developer";
 
 export default function TypingTitle() {
   const [visibleCharacters, setVisibleCharacters] = useState(0);

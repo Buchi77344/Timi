@@ -13,30 +13,30 @@ export default function Hero() {
             <Reveal>
               <p className="mb-6 inline-flex items-center gap-2 rounded-sm border border-blueprint-light/40 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-blueprint-light">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-brass" />
-                White-label development · Agency support
+                Full-stack development · AI · CRM
               </p>
             </Reveal>
 
             <Reveal delay={0.05}>
               <h1 className="font-display text-4xl font-semibold leading-[1.08] tracking-tight text-paper md:text-6xl">
-                White-Label Development Partner
+                Hi, I&apos;m Timi Festus.
                 <TypingTitle />
               </h1>
             </Reveal>
 
             <Reveal delay={0.1}>
               <p className="mt-6 max-w-lg text-base leading-relaxed text-paper/70 md:text-lg">
-                Add reliable development capacity to your agency without
-                hiring a full-time developer. I build web apps, client portals,
-                CRM integrations, and automations behind your brand, with
-                clear communication from kickoff to handoff.
+                I design and build websites, web apps, CRM systems, and AI
+                automations. I help businesses connect their tools, follow up
+                with leads faster, and replace repetitive tasks with simple,
+                reliable systems.
               </p>
             </Reveal>
 
             <Reveal delay={0.12}>
               <p className="mt-5 inline-flex items-center gap-2 rounded-sm border border-paper/15 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-paper/70">
                 <span className="h-1.5 w-1.5 rounded-full bg-patina" />
-                White-label builds · Project-based support
+                Open to direct projects and agency partnerships
               </p>
             </Reveal>
 
@@ -46,13 +46,13 @@ export default function Hero() {
                   href="#contact"
                   className="rounded-sm bg-brass px-6 py-3 font-mono text-xs uppercase tracking-widest text-ink transition-transform hover:-translate-y-0.5"
                 >
-                  Discuss agency support
+                  Tell me about your project
                 </a>
                 <a
-                  href="#revacore"
+                  href="#projects"
                   className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
                 >
-                  View selected work
+                  Explore my work
                 </a>
                 {RESUME_URL && <a
                   href={RESUME_URL}
