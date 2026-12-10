@@ -9,8 +9,7 @@ export const WHATSAPP_NUMBER = "+2348135495049";
 export const WHATSAPP_DISPLAY = "+234 813 549 5049";
 export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER.replace(/[^0-9]/g, "")}`;
 
-// TODO: set the real public resume URL (e.g. a hosted PDF or Google Drive link).
-export const RESUME_URL = "";
+export const RESUME_URL = "/Onyebuchi_Gift_Festus_CV.pdf";
 
 // Selected work.
 export const REVACORE_LIVE_URL = "https://getrevacore.com/";

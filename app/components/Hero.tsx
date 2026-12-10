@@ -56,11 +56,10 @@ export default function Hero() {
                 </a>
                 {RESUME_URL && <a
                   href={RESUME_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  download
                   className="rounded-sm border border-paper/30 px-6 py-3 font-mono text-xs uppercase tracking-widest text-paper transition-colors hover:border-paper hover:bg-paper/5"
                 >
-                  Resume
+                  Download CV
                 </a>}
               </div>
             </Reveal>

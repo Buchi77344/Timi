@@ -114,7 +114,7 @@ export default function Nav() {
                 <Icon className="h-4 w-4" />{label}
               </a>
             ))}
-            {RESUME_URL && <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center px-2 text-sm text-paper/70 hover:text-paper">Resume</a>}
+            {RESUME_URL && <a href={RESUME_URL} download className="flex min-h-11 items-center px-2 text-sm text-paper/70 hover:text-paper">Download CV</a>}
           </div>
         </nav>
       </div>
